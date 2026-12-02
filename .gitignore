@@ -1,0 +1,4 @@
+﻿build/
+dist_setup/
+__pycache__/
+*.pyc
